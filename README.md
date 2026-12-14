@@ -43,5 +43,5 @@ It rebuilds the valid IDs from the CSV and prints VALID with the person's name, 
 - **Tools used:** Perplexity, Gemini
 - **Mistakes found:**
   1. At first the loader only checked `name` and `email`, so rows missing `year` or `branch` could still get through with blanks on the pass. I changed it to require all four fields before making a pass.
-  2. It also didn't check email or year values properly, letting stuff like `notanemail` or year `9` slip in. I added checks for a basic email format and years `1` to `4`, and tested with two bad rows in the CSV to make sure they got skipped and the count stayed at 26.
+  2. It also didn't check email or year values properly, letting stuff like `notanemail` or year `9` slip in. I added checks for a basic email format and years `1` to `5`, and tested with two bad rows in the CSV to make sure they got skipped and the count stayed at 26.
   3. Since ticket IDs only use the first 10 hex chars of the hash, two entries could theoretically clash and overwrite a pass file. I added a `ValueError` check before adding to `ids` so it catches duplicates instead.
