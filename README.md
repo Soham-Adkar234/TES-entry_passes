@@ -35,8 +35,8 @@ It rebuilds the valid IDs from the CSV and prints VALID with the person's name, 
 - make_passes.py: loads and cleans the CSV, makes the IDs and generates the passes
 - validate.py: checks whether an ID belongs to a registered person
 - registrations.csv: input data
-- samples/: example passes
-- passes/: generated output
+- TES-*.png: sample generated entry passes
+- passes/: folder created automatically when running the script to store all generated passes
 
 ## AI use
 
